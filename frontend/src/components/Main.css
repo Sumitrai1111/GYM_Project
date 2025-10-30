@@ -1,0 +1,230 @@
+.container {
+  width: 100%;
+  min-height: auto;
+  margin: 0 auto;
+  background-color: #000;
+}
+
+/* Explore Products */
+.middle-background {
+  /* background-image: url("img/Background.png"); */
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 3100px;
+  position: relative;
+  z-index: 2;
+  margin-top: -40%;
+  padding-top: 200px;
+}
+
+.white-background h2 {
+  font-size: 34px;
+  margin-top: 32%;
+  margin-left: 30%;
+  color: black;
+  font-weight: bold;
+}
+
+.white-background p {
+  font-size: 16px;
+  width: 50%;
+  color: black;
+  margin-top: 50px;
+  margin-bottom: 80px;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight: 599;
+  font-family: Museo-300;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.product {
+  background: #fff;
+  padding: 13px;
+  border: 1px solid #ddd;
+  width: 300px;
+  height: 280px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.product img {
+  max-width: 100%;
+  height: 90%;
+  margin-bottom: 8px;
+  background: #dde6e8;
+}
+
+.product-text {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  text-align: start;
+  padding-left: 8px;
+  padding-right: 6px;
+  margin-bottom: 10px;
+}
+
+.product p,
+.product span {
+  display: inline-block;
+  margin: 0;
+  font-size: 17px;
+  color: black;
+  font-family: Museo-300;
+}
+
+.product p {
+  font-weight: 520;
+}
+
+.product span {
+  font-weight: bold;
+}
+
+/* Performance Sections */
+.performance {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 20px;
+  padding-right: 20%;
+  margin-top: 4%;
+}
+
+.performance-text {
+  flex: 1;
+  max-width: 350px;
+  margin-top: 8%;
+  margin-left: 22%;
+}
+
+.performance-text h2 {
+  font-size: 38px;
+  line-height: 1;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #000;
+  width: 380px;
+}
+
+.performance-text p {
+  font-size: 14px;
+  margin-bottom: 45px;
+  color: #333;
+  width: 480px;
+  font-weight: 600;
+  font-family: Museo-300;
+}
+
+.performance-img {
+  flex: 1;
+  text-align: center;
+}
+
+.performance-img img {
+  display: block;
+}
+.btn {
+  position: relative;
+  display: inline-block;
+}
+
+.btn img {
+  display: block;
+  width: 125px;
+  height: 40px;
+}
+
+.btn span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  pointer-events: none;
+}
+
+/* Newsletter Section */
+.newsletter {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 18%;
+  padding-left: 6%;
+}
+
+.newsletter-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.newsletter-content h3 {
+  font-size: 28px;
+  font-weight: 400;
+  color: #fff;
+  line-height: 1.4;
+}
+
+.newsletter-content h3 span {
+  color: #ffcc00;
+  font-weight: 600;
+  font-size: 38px;
+}
+
+/* form container */
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  width: 500px;
+  height: 45px;
+}
+
+/* input */
+.newsletter-form input {
+  flex: 1;
+  width: 580px;
+  height: 45px;
+  padding-left: 40px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #fff;
+  background: no-repeat center/100% 100%;
+  font-size: 13px;
+}
+
+.newsletter-form input::placeholder {
+  color: #aaa;
+}
+
+/* submit button */
+.newsletter-form button {
+  width: 170px; /* should match btn5.png’s width */
+  height: 100%;
+  background: no-repeat center/100% 100%;
+  color: #ffcc00;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  position: relative;
+  z-index: 2;
+  left: -5%;
+  margin-left: -15%;
+  font-size: 16px;
+}
+
+/* hover effect */
+.newsletter-form button:hover {
+  filter: brightness(1.2);
+}
